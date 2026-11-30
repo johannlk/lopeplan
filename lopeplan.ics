@@ -1,0 +1,762 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Treningsplan//Lopeplan//NO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lopeplan-u1-1@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260825
+SUMMARY:Rolig løp 8 km
+DESCRIPTION:Rolig løp: 8 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u1-2@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260827
+SUMMARY:Intervall: 6x5 min
+DESCRIPTION:Intervall: 6 x 5 min i tempo 4:20–4:30/km\, puls 160–170 bp
+ m (roligere enn terskel 4:37/km\, skal være gjentakbart)\, med 2 min roli
+ g jogg mellom (tempo over 5:53/km i pausene)
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u1-3@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260830
+SUMMARY:Langtur 13-14 km
+DESCRIPTION:Langtur: 13–14 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u2-1@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260901
+SUMMARY:Rolig løp 9 km
+DESCRIPTION:Rolig løp: 9 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u2-2@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260903
+SUMMARY:Tempoøkt 20 min
+DESCRIPTION:Tempoøkt: 20 min sammenhengende i tempo 4:35–4:45/km\, puls 
+ 160–172 (mål: stabil puls\, ikke stigende mot maks)\, med 10 min oppvar
+ ming/nedjogg i tempo over 5:53/km. Justert 3/9 basert på Garmin-terskel 4
+ :37/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u2-3@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260906
+SUMMARY:Langtur 15 km
+DESCRIPTION:Langtur: 15 km i tempo 4:45–5:53/km (sone "Rolig/base" til "M
+ oderat")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u3-1@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260908
+SUMMARY:Rolig løp 8 km
+DESCRIPTION:Rolig løp: 8 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u3-2@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260910
+SUMMARY:Intervall: 5x1000m
+DESCRIPTION:Intervall: 5 x 1000 m i tempo 4:00–4:15/km\, puls kan gå mot
+  175–180 (kort\, hard VO2maks-type\, hardere enn terskel 4:37/km)\, med 
+ 2–3 min rolig jogg mellom (tempo over 5:53/km i pausene)
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u3-3@treningsplan
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260913
+SUMMARY:Langtur 16-17 km
+DESCRIPTION:Langtur: 16–17 km i tempo 4:45–5:53/km (sone "Rolig/base" t
+ il "Moderat")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u4-1@treningsplan
+DTSTAMP:20260914T000000Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:Rolig løp 6 km (avlastning)
+DESCRIPTION:Avlastningsuke pga. leggsmerter. Rolig løp: 6 km i tempo 5:04
+ –5:53/km\, kort og behagelig - ingen kvalitet
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u4-2@treningsplan
+DTSTAMP:20260914T000000Z
+DTSTART;VALUE=DATE:20260917
+SUMMARY:Rolig løp 6-7 km (avlastning)
+DESCRIPTION:Avlastningsuke pga. leggsmerter. Rolig løp i stedet for tempo
+ økt: 6–7 km i tempo 5:04–5:53/km\, ingen terskel/intervall denne uken
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u4-3@treningsplan
+DTSTAMP:20260914T000000Z
+DTSTART;VALUE=DATE:20260920
+SUMMARY:Langtur 12-13 km (redusert)
+DESCRIPTION:Avlastningsuke pga. leggsmerter. Langtur redusert fra 18 til 12
+ –13 km\, tempo 4:45–5:53/km. Avslutt tidligere hvis leggene melder seg
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u5-1@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20260922
+SUMMARY:Rolig løp 8 km
+DESCRIPTION:Rolig løp: 8 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u5-2@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20260924
+SUMMARY:Intervall: 6x5 min
+DESCRIPTION:Intervall: 6 x 5 min i tempo 4:20–4:30/km\, puls 160–170 bp
+ m\, med 2 min rolig jogg mellom (tempo over 5:53/km i pausene)
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u5-3@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20260927
+SUMMARY:Langtur 14-15 km
+DESCRIPTION:Langtur: 14–15 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u6-1@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20260929
+SUMMARY:Rolig løp 9 km
+DESCRIPTION:Rolig løp: 9 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u6-2@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:Tempoøkt 20 min
+DESCRIPTION:Tempoøkt: 20 min sammenhengende i tempo 4:35–4:45/km\, puls 
+ 160–172 (stabil\, ikke stigende)\, med 10 min oppvarming/nedjogg i tempo
+  over 5:53/km
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u6-3@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261004
+SUMMARY:Langtur 16 km
+DESCRIPTION:Langtur: 16 km i tempo 4:45–5:53/km (sone "Rolig/base" til "M
+ oderat")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u7-1@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261006
+SUMMARY:Rolig løp 8-9 km
+DESCRIPTION:Rolig løp: 8–9 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u7-2@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261008
+SUMMARY:Intervall: 5x1000m
+DESCRIPTION:Intervall: 5 x 1000 m i tempo 3:50–4:05/km\, puls kan gå mot
+  175–180 (kort\, hard VO2maks-type). Justert 1/10 basert på gjentatt ko
+ ntrollert tempoprestasjon.\, med 2–3 min rolig jogg mellom (tempo over 5
+ :53/km i pausene)
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u7-3@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261011
+SUMMARY:Langtur 17-18 km
+DESCRIPTION:Langtur: 17–18 km i tempo 4:35–5:53/km (sone "Rolig/base" t
+ il "Moderat")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u8-1@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261013
+SUMMARY:Rolig løp 8 km
+DESCRIPTION:Rolig løp: 8 km i tempo 5:04–5:53/km (sone "Rolig/base")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u8-2@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261015
+SUMMARY:Tempoøkt 25 min
+DESCRIPTION:Tempoøkt: 25 min sammenhengende i tempo 4:25–4:35/km\, puls 
+ 160–172 (stabil). Justert 1/10 basert på gjentatt kontrollert tempopres
+ tasjon.\, med 10 min oppvarming/nedjogg i tempo over 5:53/km
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u8-3@treningsplan
+DTSTAMP:20260920T000000Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:Langtur 18-19 km
+DESCRIPTION:Langtur: 18–19 km i tempo 4:35–5:53/km (sone "Rolig/base" t
+ il "Moderat")
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u9-1@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:Rolig løp 8-9 km
+DESCRIPTION:ROLIG LØP – 8–9 km (ca. 45–50 min)\n\nTempo: 5:04–5:53
+ /km (mølle ca. 10\,2–11\,8 km/h\, 1 % stigning)\nPuls: ca. 140–155\, 
+ aldri over ca. 160\nInnsats: du skal kunne føre en samtale hele veien.\n\
+ nFormål: restitusjon etter søndagens harde økt og grunnlag for torsdage
+ ns kvalitet.\n\nHvis du er sliten: kort ned til 6 km eller sakk farten ned
+  mot 5:50/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw9@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261021
+SUMMARY:Svømming 1200 m (rolig)
+DESCRIPTION:SVØMMING – 1200 m (ca. 30–35 min)\n\n1) Oppvarming: 200 m 
+ rolig crawl.\n2) Drill: 4 x 50 m teknikk med 15 sek pause. Forslag: enarms
+ svømming\, fingertupp-drag\, sidespark. Fokus: lang rekkevidde og rolig p
+ ust.\n3) Hoveddel: 6 x 100 m jevnt\, innsats 6 av 10\, 20 sek pause. Hold 
+ samme tid på alle 100-meterne.\n4) Nedsvømming: 200 m helt rolig.\n\nTot
+ alt: 200 + 200 + 600 + 200 = 1200 m.\nHvorfor onsdag: dagen før torsdagen
+ s harde løpeøkt. Holdes rolig og skal ikke gjøre deg sliten.\nHvis bein
+ a eller skuldrene er tunge: bruk pull buoy på 100-meterne eller kutt 1–
+ 2 stk.\nTilpass: lander du utenfor 30–35 min\, juster antall 100-metere.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u9-2@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261022
+SUMMARY:45/15 intervaller 3x8
+DESCRIPTION:45/15 INTERVALLER – VO2maks (ca. 50 min\, ca. 10 km)\n\n1) Op
+ pvarming: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h)
+ . Gjerne 2–3 stigningsløp på 15 sek mot slutten.\n2) Hoveddel: 3 serie
+ r à 8 reps. Hver rep = 45 sek hardt + 15 sek lett.\n   • Hardt: hardere
+  enn 1000 m-fart (3:50–4:05/km). Mølle som veiledning ca. 15\,5–16\,5
+  km/h. Styr etter følelse (sterkt\, men kontrollert) og ikke etter puls.\
+ n   • Lett: 15 sek rolig jogg (mølle ca. 9–10 km/h).\n   • Mellom s
+ eriene: 2–3 min rolig jogg eller gange.\n3) Nedjogg: 10 min helt rolig.\
+ n\nPuls: henger etter farten på så korte drag. Kan ligge 160–175 og to
+ ppe seg mot slutten av hver serie.\nMål: samme innsats i alle reps. Må d
+ u bremse kraftig i siste serie\, var du for hard i starten.\nMølle: sett 
+ 1 % stigning. Bruk mølla sin egen fartsinnstilling og ikke Stravas mølle
+ distanse.\nHvis du er sliten: ta én serie mindre.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u9-3@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261024
+SUMMARY:Rolig løp 6 km
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/h\, 1 % stigning)\nPuls: ca. 140–155\, aldri ove
+ r ca. 160\nInnsats: du skal kunne føre en samtale hele veien.\n\nFormål:
+  holde beina i gang dagen før en hard økt. Må være helt uanstrengt.\n\
+ nHvis du er sliten: kort ned eller dropp økten hvis leggene er tunge. Den
+  er ikke viktig nok til å ta sjansen.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u9-4@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261025
+SUMMARY:Intervall: 4x4 min
+DESCRIPTION:4 x 4 MIN – VO2maks (ca. 44 min\, ca. 8\,5 km)\n\n1) Oppvarmi
+ ng: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h).\n2) 
+ Hoveddel: 4 x 4 min i 4:12–4:20/km (mølle ca. 13\,8–14\,3 km/h). Puls
+ : bygger seg opp til ca. 168–178 mot slutten av hvert drag.\n3) Pause: 2
+ :30 rolig jogg (mølle ca. 9–10 km/h) mellom dragene.\n4) Nedjogg: 10 mi
+ n helt rolig.\n\nMål: like fort i alle fire drag. Start litt forsiktig i 
+ første drag\, så du slipper å sakke ned i drag 3–4.\nMølle: sett 1 %
+  stigning. Bruk mølla sin egen fartsinnstilling og ikke Stravas mølledis
+ tanse.\nHvis du er sliten: kjør 3 drag\, eller flytt økten til mandag.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u10-1@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261027
+SUMMARY:Rolig løp 9 km
+DESCRIPTION:ROLIG LØP – 9 km (ca. 50 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/h\, 1 % stigning)\nPuls: ca. 140–155\, aldri ove
+ r ca. 160\nInnsats: du skal kunne føre en samtale hele veien.\n\nFormål:
+  restitusjon etter søndagens harde økt og grunnlag for torsdagens kvalit
+ et.\n\nHvis du er sliten: kort ned til 6 km eller sakk farten ned mot 5:50
+ /km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw10@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261028
+SUMMARY:Svømming 1300 m (rolig)
+DESCRIPTION:SVØMMING – 1300 m (ca. 30–35 min)\n\n1) Oppvarming: 200 m 
+ rolig crawl.\n2) Drill: 4 x 50 m teknikk med 15 sek pause. Forslag: enarms
+ svømming\, fingertupp-drag\, sidespark. Fokus: lang rekkevidde og rolig p
+ ust.\n3) Hoveddel: 7 x 100 m jevnt\, innsats 6 av 10\, 20 sek pause. Hold 
+ samme tid på alle 100-meterne.\n4) Nedsvømming: 200 m helt rolig.\n\nTot
+ alt: 200 + 200 + 700 + 200 = 1300 m.\nHvorfor onsdag: dagen før torsdagen
+ s harde løpeøkt. Holdes rolig og skal ikke gjøre deg sliten.\nHvis bein
+ a eller skuldrene er tunge: bruk pull buoy på 100-meterne eller kutt 1–
+ 2 stk.\nTilpass: lander du utenfor 30–35 min\, juster antall 100-metere.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u10-2@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261029
+SUMMARY:Intervall: 6x800 m
+DESCRIPTION:6 x 800 m – VO2maks (ca. 50 min\, ca. 10 km)\n\n1) Oppvarming
+ : 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h).\n2) Ho
+ veddel: 6 x 800 m i 3:55–4:05/km (mølle ca. 14\,7–15\,3 km/h). Puls: 
+ opp mot 175–180 mot slutten av hvert drag.\n3) Pause: 2 min rolig jogg (
+ mølle ca. 9–10 km/h) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\
+ nMål: jevne tider på alle seks drag. Hvert drag skal ta ca. 3:08–3:16.
+  Start litt kontrollert.\nMølle: sett 1 % stigning. Bruk mølla sin egen 
+ fartsinnstilling og ikke Stravas mølledistanse.\nHvis du er sliten: kjør
+  5 drag\, eller sakk farten til ca. 4:05/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u10-3@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:Rolig løp 6 km
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/h\, 1 % stigning)\nPuls: ca. 140–155\, aldri ove
+ r ca. 160\nInnsats: du skal kunne føre en samtale hele veien.\n\nFormål:
+  holde beina i gang dagen før en hard økt. Må være helt uanstrengt.\n\
+ nHvis du er sliten: kort ned eller dropp økten hvis leggene er tunge. Den
+  er ikke viktig nok til å ta sjansen.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u10-4@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:Tempo: 2x15 min
+DESCRIPTION:TEMPO 2 x 15 MIN – terskel (ca. 53 min\, ca. 11 km)\n\n1) Opp
+ varming: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h).
+ \n2) Hoveddel: 2 x 15 min i 4:20–4:30/km (mølle ca. 13\,3–13\,8 km/h)
+ . Puls: 160–172\, stabil.\n3) Pause: 3 min rolig jogg (mølle ca. 9–10
+  km/h) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nMål: jevn puls 
+ som ikke stiger mot 180. Start på rolig side (4:28–4:30/km) de første 
+ 3 min og la farten komme etter følelse.\nMølle: sett 1 % stigning. Bruk 
+ mølla sin egen fartsinnstilling og ikke Stravas mølledistanse.\nHvis du 
+ er sliten: kjør 2 x 12 min\, eller flytt økten til mandag.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u11-1@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261103
+SUMMARY:Rolig løp 8-9 km
+DESCRIPTION:ROLIG LØP – 8–9 km (ca. 45–50 min)\n\nTempo: 5:04–5:53
+ /km (mølle ca. 10\,2–11\,8 km/h)\nPuls: ca. 140–155\, aldri over ca. 
+ 160\nInnsats: du skal kunne føre en samtale hele veien.\n\nFormål: resti
+ tusjon etter søndagens harde økt og grunnlag for torsdagens kvalitet.\n\
+ nHvis du er sliten: kort ned til 6 km eller sakk farten ned mot 5:50/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw11@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261104
+SUMMARY:Svømming ca. 1000 m (teknikk)
+DESCRIPTION:SVØMMING – teknikkøkt\, ca. 1000 m (eget tempo)\n\nDu er i 
+ en opplæringsfase: målet er teknikk og pust\, ikke distanse eller tid.\n
+ \n1) Oppvarming: 100 m rolig crawl.\n2) Drill: 4 x 50 m teknikk\, pause et
+ ter behov. Forslag: enarmssvømming\, fingertupp-drag\, sidespark. Fokus: 
+ lang rekkevidde og rolig pust.\n3) Hoveddel: 10 x 50 m i eget tempo\, inns
+ ats 5 av 10\, pause etter behov. Pull buoy er valgfritt (bruk den gjerne m
+ ot slutten hvis leggene varsler kramper).\n4) Nedsvømming: 100 m helt rol
+ ig.\n\nHvorfor onsdag: dagen før torsdagens harde løpeøkt. Holdes rolig
+  og skal ikke gjøre deg sliten.\nStopp eller bytt til pull buoy hvis du k
+ jenner krampe i leggene. Kortere økt er helt greit.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u11-2@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261105
+SUMMARY:45/15 intervaller 3x10
+DESCRIPTION:45/15 INTERVALLER – VO2maks (ca. 56 min\, ca. 11\,5 km)\nProg
+ resjon fra uke 9: nå 10 reps per serie i stedet for 8.\n\n1) Oppvarming: 
+ 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h). Gjerne 2
+ –3 stigningsløp på 15 sek mot slutten.\n2) Hoveddel: 3 serier à 10 re
+ ps. Hver rep = 45 sek hardt + 15 sek lett.\n   • Hardt: hardere enn 1000
+  m-fart (3:52–4:03/km). Mølle: start på 16\,0 km/h og øk mot 16\,5–
+ 17\,0 i de siste repsene hvis det er kontrollert. Styr etter følelse (ste
+ rkt\, men kontrollert) og ikke etter puls.\n   • Lett: 15 sek rolig jogg
+  (mølle ca. 9–10 km/h).\n   • Mellom seriene: 3 min rolig jogg eller 
+ gange.\n3) Nedjogg: 10 min helt rolig.\n\nPuls: henger etter farten på s
+ å korte drag. Kan ligge 160–175 og toppe seg mot slutten av hver serie.
+ \nMål: samme innsats i alle reps. Må du bremse kraftig i siste serie\, v
+ ar du for hard i starten.\nMølle: 0 % stigning. Bruk mølla sin egen fart
+ sinnstilling og ikke Stravas mølledistanse.\nHvis du er sliten: ta én se
+ rie mindre.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u11-3@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261107
+SUMMARY:Rolig løp 6 km
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/h)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: holde beina i 
+ gang dagen før en hard økt. Må være helt uanstrengt.\n\nHvis du er sli
+ ten: kort ned eller dropp økten hvis leggene er tunge. Den er ikke viktig
+  nok til å ta sjansen.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u11-4@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261108
+SUMMARY:Intervall: 5x4 min
+DESCRIPTION:5 x 4 MIN – VO2maks (ca. 52 min\, ca. 10 km)\n\n1) Oppvarming
+ : 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h).\n2) Ho
+ veddel: 5 x 4 min i 4:00–4:08/km (mølle ca. 14\,7–15\,0 km/h). Puls: 
+ 165–177\, bygger seg opp mot slutten av hvert drag.\n3) Pause: 2 min rol
+ ig jogg (mølle ca. 9–10 km/h) mellom dragene.\n4) Nedjogg: 10 min helt 
+ rolig.\n\nMål: jevne drag. Start på 4:08 (14\,5 km/h) i drag 1 og hold d
+ eg på 4:00–4:05 resten. Du løp 4x4 på 3:55–4:00 den 25. oktober\, s
+ å dette er litt mer kontrollert\, med ett drag ekstra og 2 min pause.\nAl
+ ternativ: 5 x 1000 m i 3:55–4:03/km hvis du heller vil ha distansedrag.\
+ nMølle: 0 % stigning. Bruk mølla sin egen fartsinnstilling og ikke Strav
+ as mølledistanse.\nHvis du er sliten: kjør 4 drag\, eller flytt økten t
+ il mandag.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u12-1@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261110
+SUMMARY:Rolig løp 8 km (avlastningsuke)
+DESCRIPTION:ROLIG LØP – 8 km (ca. 44 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/h)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: restitusjon et
+ ter søndagens harde økt og grunnlag for torsdagens kvalitet.\nAvlastning
+ suke: hold innsatsen lav.\nHvis du er sliten: kort ned til 6 km eller sakk
+  farten ned mot 5:50/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw12@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261111
+SUMMARY:Svømming ca. 900 m (avlastning\, teknikk)
+DESCRIPTION:SVØMMING – teknikkøkt\, ca. 900 m (eget tempo)\n\nDu er i e
+ n opplæringsfase: målet er teknikk og pust\, ikke distanse eller tid.\n\
+ n1) Oppvarming: 100 m rolig crawl.\n2) Drill: 4 x 50 m teknikk\, pause ett
+ er behov. Forslag: enarmssvømming\, fingertupp-drag\, sidespark. Fokus: l
+ ang rekkevidde og rolig pust.\n3) Hoveddel: 8 x 50 m i eget tempo\, innsat
+ s 4–5 av 10 (lett)\, pause etter behov. Pull buoy er valgfritt (bruk den
+  gjerne mot slutten hvis leggene varsler kramper).\n4) Nedsvømming: 100 m
+  helt rolig.\n\nAvlastningsuke: litt lettere enn vanlig.\nHvorfor onsdag: 
+ dagen før torsdagens harde løpeøkt. Holdes rolig og skal ikke gjøre de
+ g sliten.\nStopp eller bytt til pull buoy hvis du kjenner krampe i leggene
+ . Kortere økt er helt greit.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u12-2@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261112
+SUMMARY:45/15 kort (avlastning)
+DESCRIPTION:45/15 INTERVALLER – VO2maks (ca. 39 min\, ca. 8 km)\nAvlastni
+ ngsuke: kun 2 serier og litt lavere innsats enn vanlig (ca. 90 %).\n\n1) O
+ ppvarming: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/h
+ ). Gjerne 2–3 stigningsløp på 15 sek mot slutten.\n2) Hoveddel: 2 seri
+ er à 8 reps. Hver rep = 45 sek hardt + 15 sek lett.\n   • Hardt: harder
+ e enn 1000 m-fart (3:52–4:03/km). Mølle: start på 16\,0 km/h og øk mo
+ t 16\,5–17\,0 i de siste repsene hvis det er kontrollert. Styr etter fø
+ lelse (sterkt\, men kontrollert) og ikke etter puls.\n   • Lett: 15 sek 
+ rolig jogg (mølle ca. 9–10 km/h).\n   • Mellom seriene: 3 min rolig j
+ ogg eller gange.\n3) Nedjogg: 10 min helt rolig.\n\nPuls: henger etter far
+ ten på så korte drag. Kan ligge 160–175 og toppe seg mot slutten av hv
+ er serie.\nMål: samme innsats i alle reps. Må du bremse kraftig i siste 
+ serie\, var du for hard i starten.\nMølle: 0 % stigning. Bruk mølla sin 
+ egen fartsinnstilling og ikke Stravas mølledistanse.\nHvis du er sliten: 
+ ta én serie mindre.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u12-3@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261114
+SUMMARY:Rolig løp 6 km (avlastning)
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/h)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: holde beina i 
+ gang dagen før en hard økt. Må være helt uanstrengt.\nAvlastningsuke: 
+ hold innsatsen lav.\nHvis du er sliten: kort ned eller dropp økten hvis l
+ eggene er tunge. Den er ikke viktig nok til å ta sjansen.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u12-4@treningsplan
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:Rolig løp 10-12 km (avlastning)
+DESCRIPTION:ROLIG LØP – 10–12 km (ca. 55–65 min)\n\nTempo: 5:04–5:
+ 53/km (mølle ca. 10\,2–11\,8 km/h)\nPuls: ca. 140–155\, aldri over ca
+ . 160\nInnsats: du skal kunne føre en samtale hele veien.\n\nFormål: avs
+ lutte blokken rolig og komme friskt inn i neste periode. Helt uanstrengt.\
+ nAvlastningsuke: tempo i øvre del av sonen (5:30–5:50/km) er helt greit
+ .\nHvis du er sliten: kort ned til 8 km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u13-2@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261119
+SUMMARY:Intervall: 6x3 min
+DESCRIPTION:6 x 3 MIN – VO2maks (ca. 48 min\, ca. 9\,5 km)\n\n1) Oppvarmi
+ ng: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/t).\n2) 
+ Hoveddel: 6 x 3 min i 3:55–4:00/km (mølle ca. 15\,0–15\,3 km/t). Puls
+ : 155–170\, bygger seg opp mot slutten.\n3) Pause: 2 min rolig jogg (mø
+ lle ca. 9–10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nM
+ ål: jevne drag. Start i 15\,0 km/t og gå opp mot 15\,3 fra drag 4 hvis d
+ et kjennes kontrollert.\n\nDette er samme økt som du løp 29. oktober (3:
+ 55 → 3:47).\nMølle: 0 % stigning. Fartsinnstillingen på mølla kan avv
+ ike fra virkeligheten\, så bruk puls og følelse som kontroll de første 
+ draga hvis du er på en annen mølle enn vanlig. Ikke bruk Stravas mølled
+ istanse.\nHvis du er sliten: kjør 5 drag.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u13-3@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261121
+SUMMARY:Rolig løp 6 km
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: holde beina i 
+ gang dagen før en hard økt. Må være helt uanstrengt.\n\nHvis du er sli
+ ten: kort ned eller dropp økten hvis leggene er tunge.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u13-4@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261122
+SUMMARY:Tempo: 2x15 min
+DESCRIPTION:TEMPO 2 x 15 MIN – terskel (ca. 53 min\, ca. 10\,5 km)\n\n1) 
+ Oppvarming: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/
+ t).\n2) Hoveddel: 2 x 15 min i 4:15–4:22/km (mølle ca. 13\,7–14\,1 km
+ /t). Puls: 150–165\, stabil.\n3) Pause: 3 min rolig jogg (mølle ca. 9
+ –10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nMål: jevn 
+ puls som ikke stiger mot 175. Start på 4:22 og la farten komme etter føl
+ else.\n\nSist (1. nov) løp du 4:17 med puls 152/159.\nMølle: 0 % stignin
+ g. Fartsinnstillingen på mølla kan avvike fra virkeligheten\, så bruk p
+ uls og følelse som kontroll de første draga hvis du er på en annen møl
+ le enn vanlig. Ikke bruk Stravas mølledistanse.\nHvis du er sliten: kjør
+  2 x 12 min.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u14-1@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:Rolig løp 8-9 km
+DESCRIPTION:ROLIG LØP – 8–9 km (ca. 45–50 min)\n\nTempo: 5:04–5:53
+ /km (mølle ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 
+ 160\nInnsats: du skal kunne føre en samtale hele veien.\n\nFormål: resti
+ tusjon etter søndagens harde økt og grunnlag for torsdagens kvalitet.\n\
+ nHvis du er sliten: kort ned til 6 km eller sakk farten ned mot 5:50/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw14@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261125
+SUMMARY:Svømming ca. 1000 m (teknikk)
+DESCRIPTION:SVØMMING – teknikkøkt\, ca. 1000 m (eget tempo)\n\nDu er i 
+ en opplæringsfase: målet er teknikk og pust\, ikke distanse eller tid.\n
+ \n1) Oppvarming: 100 m rolig crawl.\n2) Drill: 4 x 50 m teknikk\, pause et
+ ter behov. Forslag: enarmssvømming\, fingertupp-drag\, sidespark. Fokus: 
+ lang rekkevidde og rolig pust.\n3) Hoveddel: 10 x 50 m i eget tempo\, inns
+ ats 5 av 10\, pause etter behov. Pull buoy er valgfritt (bruk den gjerne m
+ ot slutten hvis leggene varsler kramper).\n4) Nedsvømming: 100 m helt rol
+ ig.\n\nHvorfor onsdag: dagen før torsdagens harde løpeøkt. Holdes rolig
+  og skal ikke gjøre deg sliten.\nStopp eller bytt til pull buoy hvis du k
+ jenner krampe i leggene. Kortere økt er helt greit.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u14-2@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261126
+SUMMARY:45/15 intervaller 3x10
+DESCRIPTION:45/15 INTERVALLER – VO2maks (ca. 56 min\, ca. 11\,5 km)\nProg
+ resjon: mer fart\, ikke flere reps. Forrige gang (5/11) holdt du 15\,6–1
+ 6\,0 med god margin.\n\n1) Oppvarming: 10 min rolig jogg (ca. 5:30–6:00/
+ km\, mølle ca. 10–11 km/t). Gjerne 2–3 stigningsløp på 15 sek mot s
+ lutten.\n2) Hoveddel: 3 serier à 10 reps. Hver rep = 45 sek hardt + 15 se
+ k lett.\n   • Hardt: hardere enn 1000 m-fart (3:52–4:03/km). Mølle: s
+ tart på 16\,0 km/t og øk mot 16\,5–17\,0 i de siste repsene hvis det e
+ r kontrollert. Styr etter følelse og ikke etter puls.\n   • Lett: 15 se
+ k rolig jogg eller gange.\n   • Mellom seriene: 3 min rolig jogg eller g
+ ange.\n3) Nedjogg: 10 min helt rolig.\n\nPuls: henger etter farten på så
+  korte drag. Kan ligge 155–170 og toppe seg mot slutten av hver serie.\n
+ Mål: samme innsats i alle reps.\nMølle: 0 % stigning. Fartsinnstillingen
+  på mølla kan avvike fra virkeligheten\, så bruk puls og følelse som k
+ ontroll de første draga hvis du er på en annen mølle enn vanlig. Ikke b
+ ruk Stravas mølledistanse.\nHvis du er sliten: ta én serie mindre.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u14-3@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261128
+SUMMARY:Rolig løp 6 km
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: holde beina i 
+ gang dagen før en hard økt. Må være helt uanstrengt.\n\nHvis du er sli
+ ten: kort ned eller dropp økten hvis leggene er tunge.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u14-4@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261129
+SUMMARY:Intervall: 5x4 min
+DESCRIPTION:5 x 4 MIN – VO2maks (ca. 48 min\, ca. 9\,5 km)\n\n1) Oppvarmi
+ ng: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/t).\n2) 
+ Hoveddel: 5 x 4 min i 4:00–4:08/km (mølle ca. 14\,5–15\,0 km/t). Puls
+ : 155–172\, bygger seg opp mot slutten.\n3) Pause: 2 min rolig jogg (mø
+ lle ca. 9–10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nM
+ ål: jevne drag. Start på 4:08 i drag 1 og hold 4:00–4:05 resten.\n\nSi
+ st (8/11) løp du 4:04 → 3:58 med puls 152 → 163.\nMølle: 0 % stignin
+ g. Fartsinnstillingen på mølla kan avvike fra virkeligheten\, så bruk p
+ uls og følelse som kontroll de første draga hvis du er på en annen møl
+ le enn vanlig. Ikke bruk Stravas mølledistanse.\nHvis du er sliten: kjør
+  4 drag.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u15-1@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:Rolig løp 9 km
+DESCRIPTION:ROLIG LØP – 9 km (ca. 50 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: restitusjon et
+ ter søndagens harde økt og grunnlag for torsdagens kvalitet.\n\nHvis du 
+ er sliten: kort ned til 6 km eller sakk farten ned mot 5:50/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw15@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Svømming ca. 1000 m (teknikk)
+DESCRIPTION:SVØMMING – teknikkøkt\, ca. 1000 m (eget tempo)\n\nDu er i 
+ en opplæringsfase: målet er teknikk og pust\, ikke distanse eller tid.\n
+ \n1) Oppvarming: 100 m rolig crawl.\n2) Drill: 4 x 50 m teknikk\, pause et
+ ter behov. Forslag: enarmssvømming\, fingertupp-drag\, sidespark. Fokus: 
+ lang rekkevidde og rolig pust.\n3) Hoveddel: 10 x 50 m i eget tempo\, inns
+ ats 5 av 10\, pause etter behov. Pull buoy er valgfritt (bruk den gjerne m
+ ot slutten hvis leggene varsler kramper).\n4) Nedsvømming: 100 m helt rol
+ ig.\n\nHvorfor onsdag: dagen før torsdagens harde løpeøkt. Holdes rolig
+  og skal ikke gjøre deg sliten.\nStopp eller bytt til pull buoy hvis du k
+ jenner krampe i leggene. Kortere økt er helt greit.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u15-2@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:Intervall: 6x4 min
+DESCRIPTION:6 x 4 MIN – VO2maks (ca. 54 min\, ca. 10 km)\n\n1) Oppvarming
+ : 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/t).\n2) Ho
+ veddel: 6 x 4 min i 4:00–4:06/km (mølle ca. 14\,6–15\,0 km/t). Puls: 
+ 158–174\, bygger seg opp mot slutten.\n3) Pause: 2 min rolig jogg (møll
+ e ca. 9–10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nMål
+ : jevne drag. Start på 4:06 og hold 4:00–4:04. Ikke gå raskere selv om
+  det kjennes lett.\n\nMølle: 0 % stigning. Fartsinnstillingen på mølla 
+ kan avvike fra virkeligheten\, så bruk puls og følelse som kontroll de f
+ ørste draga hvis du er på en annen mølle enn vanlig. Ikke bruk Stravas 
+ mølledistanse.\nHvis du er sliten: kjør 5 drag.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u15-3@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:Rolig løp 6 km
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: holde beina i 
+ gang dagen før en hard økt. Må være helt uanstrengt.\n\nHvis du er sli
+ ten: kort ned eller dropp økten hvis leggene er tunge.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u15-4@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:Tempo: 3x10 min
+DESCRIPTION:TEMPO 3 x 10 MIN – terskel (ca. 54 min\, ca. 10\,5 km)\n\n1) 
+ Oppvarming: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/
+ t).\n2) Hoveddel: 3 x 10 min i 4:15–4:22/km (mølle ca. 13\,7–14\,1 km
+ /t). Puls: 150–165\, stabil.\n3) Pause: 2 min rolig jogg (mølle ca. 9
+ –10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nMål: jevn 
+ puls og jevn fart gjennom alle tre drag.\n\nMølle: 0 % stigning. Fartsinn
+ stillingen på mølla kan avvike fra virkeligheten\, så bruk puls og føl
+ else som kontroll de første draga hvis du er på en annen mølle enn vanl
+ ig. Ikke bruk Stravas mølledistanse.\nHvis du er sliten: kjør 2 x 10 min
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u16-1@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:Rolig løp 8 km (avlastningsuke)
+DESCRIPTION:ROLIG LØP – 8 km (ca. 44 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: restitusjon et
+ ter søndagens harde økt og grunnlag for torsdagens kvalitet.\nAvlastning
+ suke: hold innsatsen lav.\nHvis du er sliten: kort ned til 6 km eller sakk
+  farten ned mot 5:50/km.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-sw16@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:Svømming ca. 900 m (avlastning\, teknikk)
+DESCRIPTION:SVØMMING – teknikkøkt\, ca. 900 m (eget tempo)\n\nDu er i e
+ n opplæringsfase: målet er teknikk og pust\, ikke distanse eller tid.\n\
+ n1) Oppvarming: 100 m rolig crawl.\n2) Drill: 4 x 50 m teknikk\, pause ett
+ er behov. Forslag: enarmssvømming\, fingertupp-drag\, sidespark. Fokus: l
+ ang rekkevidde og rolig pust.\n3) Hoveddel: 8 x 50 m i eget tempo\, innsat
+ s 5 av 10\, pause etter behov. Pull buoy er valgfritt (bruk den gjerne mot
+  slutten hvis leggene varsler kramper).\n4) Nedsvømming: 100 m helt rolig
+ .\n\nAvlastningsuke: litt lettere enn vanlig.\nHvorfor onsdag: dagen før 
+ torsdagens harde løpeøkt. Holdes rolig og skal ikke gjøre deg sliten.\n
+ Stopp eller bytt til pull buoy hvis du kjenner krampe i leggene. Kortere 
+ økt er helt greit.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u16-2@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:45/15 kort (avlastning)
+DESCRIPTION:45/15 INTERVALLER – VO2maks (ca. 39 min\, ca. 8 km)\nAvlastni
+ ngsuke: kun 2 serier og ca. 90 % innsats.\n\n1) Oppvarming: 10 min rolig j
+ ogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/t). Gjerne 2–3 stignings
+ løp på 15 sek mot slutten.\n2) Hoveddel: 2 serier à 8 reps. Hver rep = 
+ 45 sek hardt + 15 sek lett.\n   • Hardt: hardere enn 1000 m-fart (3:52
+ –4:03/km). Mølle: start på 16\,0 km/t og øk mot 16\,5–17\,0 i de si
+ ste repsene hvis det er kontrollert. Styr etter følelse og ikke etter pul
+ s.\n   • Lett: 15 sek rolig jogg eller gange.\n   • Mellom seriene: 3 
+ min rolig jogg eller gange.\n3) Nedjogg: 10 min helt rolig.\n\nPuls: henge
+ r etter farten på så korte drag. Kan ligge 155–170 og toppe seg mot sl
+ utten av hver serie.\nMål: samme innsats i alle reps.\nMølle: 0 % stigni
+ ng. Fartsinnstillingen på mølla kan avvike fra virkeligheten\, så bruk 
+ puls og følelse som kontroll de første draga hvis du er på en annen mø
+ lle enn vanlig. Ikke bruk Stravas mølledistanse.\nHvis du er sliten: ta 
+ én serie mindre.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u16-3@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Rolig løp 6 km (avlastning)
+DESCRIPTION:ROLIG LØP – 6 km (ca. 33 min)\n\nTempo: 5:04–5:53/km (møl
+ le ca. 10\,2–11\,8 km/t)\nPuls: ca. 140–155\, aldri over ca. 160\nInns
+ ats: du skal kunne føre en samtale hele veien.\n\nFormål: holde beina i 
+ gang dagen før en hard økt. Må være helt uanstrengt.\nAvlastningsuke: 
+ hold innsatsen lav. Er du uthvilt og vil gjøre 3 km-test i morgen\, hold 
+ økten kort og lett.\nHvis du er sliten: kort ned eller dropp økten hvis 
+ leggene er tunge.
+END:VEVENT
+BEGIN:VEVENT
+UID:lopeplan-u16-4@treningsplan
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:Rolig 10 km ELLER 3 km-test
+DESCRIPTION:VELG ÉN AV TO (ukas siste økt):\n\nA) ROLIG 10 KM – avlastn
+ ing\nTempo: 5:04–5:53/km. Puls: ca. 140–155. Helt uanstrengt.\n\nB) 3 
+ KM-TEST (alternativ)\n1) Oppvarming: 15 min rolig jogg + 3–4 stigningsl
+ øp à 20 sek.\n2) Test: 3 km så jevnt og raskt du klarer. Start på 4:08
+ –4:10/km første km (mål: 4:05 i snitt = 12:15)\, hold farten andre km\
+ , og gi alt siste km.\n3) Nedjogg: 10 min helt rolig.\n\nGjør testen hels
+ t utendørs på flat vei eller bane. Er det mølle\, bruk en mølle du kje
+ nner og ikke stol blindt på displayfarten. Skriv ned snittpuls og makspul
+ s.\nReferanse: grov anslag i dag ca. 12:30–12:45\, mål etter blokken un
+ der 12:15\, strekkmål 12:00.\nHvis du er sliten eller har tunge ben: ta a
+ lternativ A og gjør testen uka etter.
+END:VEVENT
+END:VCALENDAR
