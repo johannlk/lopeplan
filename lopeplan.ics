@@ -759,16 +759,4 @@ DESCRIPTION:VELG ÉN AV TO (ukas siste økt):\n\nA) ROLIG 10 KM – avlastn
  der 12:15\, strekkmål 12:00.\nHvis du er sliten eller har tunge ben: ta a
  lternativ A og gjør testen uka etter.
 END:VEVENT
-BEGIN:VEVENT
-UID:lopeplan-u15-0@treningsplan
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:Rolig restitusjon 30-40 min (test)
-DESCRIPTION:ROLIG RESTITUSJONSØKT – 30–40 min (test av kalenderabonnem
- ent)\n\nTempo: 5:20–5:50/km (mølle ca. 10\,3–11\,2 km/t\, 0 % stignin
- g)\nPuls: under ca. 140\nInnsats: veldig lett\, du skal kunne snakke i hel
- e setninger.\n\nFormål: aktiv restitusjon etter søndagens tempoøkt og 
- å teste at kalenderabonnementet fra GitHub fungerer.\nHvis du er sliten: 
- kort ned til 20 min\, eller ta en rolig gåtur i stedet.
-END:VEVENT
 END:VCALENDAR
