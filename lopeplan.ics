@@ -640,17 +640,17 @@ BEGIN:VEVENT
 UID:lopeplan-u15-2@treningsplan
 DTSTAMP:20261119T000000Z
 DTSTART;VALUE=DATE:20261203
-SUMMARY:Intervall: 6x4 min
-DESCRIPTION:6 x 4 MIN – VO2maks (ca. 54 min\, ca. 10 km)\n\n1) Oppvarming
- : 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/t).\n2) Ho
- veddel: 6 x 4 min i 4:00–4:06/km (mølle ca. 14\,6–15\,0 km/t). Puls: 
- 158–174\, bygger seg opp mot slutten.\n3) Pause: 2 min rolig jogg (møll
- e ca. 9–10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nMål
- : jevne drag. Start på 4:06 og hold 4:00–4:04. Ikke gå raskere selv om
-  det kjennes lett.\n\nMølle: 0 % stigning. Fartsinnstillingen på mølla 
- kan avvike fra virkeligheten\, så bruk puls og følelse som kontroll de f
- ørste draga hvis du er på en annen mølle enn vanlig. Ikke bruk Stravas 
- mølledistanse.\nHvis du er sliten: kjør 5 drag.
+SUMMARY:Intervall: 5x4 min
+DESCRIPTION:5 x 4 MIN – VO2maks (ca. 48 min\, ca. 9\,5 km)\n\n1) Oppvarmi
+ ng: 10 min rolig jogg (ca. 5:30–6:00/km\, mølle ca. 10–11 km/t).\n2) 
+ Hoveddel: 5 x 4 min i 4:00–4:06/km (mølle ca. 14\,6–15\,0 km/t). Puls
+ : 158–174\, bygger seg opp mot slutten.\n3) Pause: 2 min rolig jogg (mø
+ lle ca. 9–10 km/t) mellom dragene.\n4) Nedjogg: 10 min helt rolig.\n\nM
+ ål: jevne drag. Start på 4:06 og hold 4:00–4:04. Ikke gå raskere selv
+  om det kjennes lett.\n\nMølle: 0 % stigning. Fartsinnstillingen på møl
+ la kan avvike fra virkeligheten\, så bruk puls og følelse som kontroll d
+ e første draga hvis du er på en annen mølle enn vanlig. Ikke bruk Strav
+ as mølledistanse.\nHvis du er sliten: kjør 4 drag.
 END:VEVENT
 BEGIN:VEVENT
 UID:lopeplan-u15-3@treningsplan
